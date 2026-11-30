@@ -434,9 +434,9 @@ function App() {
               <a href="tel:+923131399053"><Icon name="phone" /> +92 313 1399053</a>
               <span><Icon name="pin" /> Karachi, Pakistan</span>
               <div className="social-row">
-                <a href="#contact" aria-label="GitHub">GitHub ↗</a>
-                <a href="#contact" aria-label="Instagram">Instagram ↗</a>
-                <a href="#contact" aria-label="LinkedIn">LinkedIn ↗</a>
+                <a href="https://github.com/darshnacodes" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub ↗</a>
+                <a href="https://www.instagram.com/web.ads.creator/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram ↗</a>
+                <a href="https://www.linkedin.com/in/darshna-khatri/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn ↗</a>
               </div>
             </div>
           </div>
